@@ -559,19 +559,6 @@
     "CAP:": "40016"
   },
   {
-    "Indirizzo dell'offerta:": "https://tirocini.unibo.it/tirocini/studenti/gestioneaziendeconautocandidature.htm?select=1043541",
-    "Ragione Sociale:": "CUBE S.R.L.",
-    "Tipo Azienda/Ente:": "Società di Capitali",
-    "Descrizione:": "Progettazione Consulenza Certificazione in ambito energetico, impiantistico, acustico.",
-    "Settori di attività:": "Servizi alle imprese Produzione di software, consulenza informatica e attività connesse Studi di ingegneria e architettura Impiantistica termica, idraulica, elettrica e simili Commercio all'ingrosso e al dettaglio",
-    "Nazione:": "ITALIA",
-    "Provincia:": "BOLOGNA",
-    "Comune:": "IMOLA",
-    "Frazione:": "",
-    "Indirizzo:": "Via Emilia 67",
-    "CAP:": "40026"
-  },
-  {
     "Indirizzo dell'offerta:": "https://tirocini.unibo.it/tirocini/studenti/gestioneaziendeconautocandidature.htm?select=2190942",
     "Ragione Sociale:": "CYBERATING S.R.L.",
     "Tipo Azienda/Ente:": "Società di Capitali",
@@ -2115,6 +2102,20 @@
     "Telefono:": "051781738",
     "Email:": "amministrazione@serteco.biz",
     "Sito web:": "https://www.serteco.biz/"
+  },
+  {
+    "Indirizzo dell'offerta:": "https://tirocini.unibo.it/tirocini/studenti/gestioneaziendeconautocandidature.htm?select=1210071",
+    "Ragione Sociale:": "SERVIZIO INFORMATICA S.R.L.",
+    "Tipo Azienda/Ente:": "Società di Capitali",
+    "Descrizione:": "Assistenza, avviamento e sviluppo Software per aziende e per professionisti",
+    "Settori di attività:": "Produzione di software, consulenza informatica e attività connesse",
+    "Nazione:": "ITALIA",
+    "Provincia:": "BOLOGNA",
+    "Comune:": "SAN GIORGIO DI PIANO",
+    "Frazione:": "",
+    "Indirizzo:": "VIA DELL'ARTIGIANO 14/3",
+    "CAP:": "40016",
+    "Email:": "amministrazione@servizioinformatica.it"
   },
   {
     "Indirizzo dell'offerta:": "https://tirocini.unibo.it/tirocini/studenti/gestioneaziendeconautocandidature.htm?select=762053",
